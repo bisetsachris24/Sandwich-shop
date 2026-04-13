@@ -61,6 +61,7 @@ public class SandwichApp {
         }
         // display what will happen if if statements doesn't go through
         else System.out.println(" NO discount");
+        // closing  statement
         System.out.println( "Your total price is $" + totalPrice + ".");
 
     }
