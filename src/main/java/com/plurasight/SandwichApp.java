@@ -45,9 +45,9 @@ public class SandwichApp {
                 price += 1.75;
             }
         }
-
+// Asking customer's age
         System.out.println(" How old are you?");
-
+// eating line
         int customerAge =theScanner.nextInt();
          double discount =0;
 
@@ -59,7 +59,9 @@ public class SandwichApp {
             discount = totalPrice * 0.2;
             System.out.println(" You will receive 20% on your order. ");
         }
+        // display what will happen if if statements doesn't go through
         else System.out.println(" NO discount");
+        System.out.println( "Your total price is $" + totalPrice + ".");
 
     }
 
